@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Operation Alpha-Flux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>🕶️ OPERATION ALPHA-FLUX</h1>
+
+    <div class="panel">
+      <p id="rank">Rank:</p>
+      <p id="lives">Lives:</p>
+      <p id="timer">Time Left:</p>
+    </div>
+
+    <div class="panel">
+      <p class="label">Encrypted Message</p>
+      <p id="cipher">----</p>
+    </div>
+
+    <input id="answer" placeholder="Enter decoded message" autocomplete="off" autocapitalize="characters">
+
+    <details class="panel key-panel">
+      <summary>🔑 Decoder Key</summary>
+      <p class="key-help">Find each encrypted letter in the top row. The letter under it is the real letter.</p>
+      <div class="key-grid" id="decoderKey" aria-label="Decoder key"></div>
+    </details>
+
+    <div class="buttons">
+      <button onclick="checkAnswer()">DECODE</button>
+      <button onclick="clearProgress()">CLEAR PROGRESS</button>
+    </div>
+
+    <p id="result" class="status"></p>
+
+    <div class="footer">
+      Progress saved locally • Same device
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

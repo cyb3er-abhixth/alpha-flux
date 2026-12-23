@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  font-family: "Courier New", monospace;
+  color: #00ffd5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: min(400px, calc(100vw - 32px));
+  padding: 25px;
+  border: 2px solid #00ffd5;
+  border-radius: 12px;
+  background: rgba(2, 6, 23, 0.95);
+  box-shadow: 0 0 30px rgba(0, 255, 213, 0.4);
+  text-align: center;
+}
+
+h1 {
+  margin-top: 0;
+  letter-spacing: 2px;
+}
+
+.panel {
+  border: 1px dashed #00ffd5;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 15px 0;
+}
+
+.label {
+  font-weight: bold;
+}
+
+#cipher {
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  background: black;
+  border: 1px solid #00ffd5;
+  color: #00ffd5;
+  text-align: center;
+  font-size: 16px;
+}
+
+.buttons {
+  margin-top: 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 15px;
+  background: #00ffd5;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00c4a7;
+}
+
+.status {
+  margin-top: 10px;
+  min-height: 20px;
+}
+
+#timer {
+  color: #ff4d4d;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 15px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.key-panel { text-align: center; }
+.key-panel summary { cursor: pointer; font-weight: bold; }
+.key-help { font-size: 13px; line-height: 1.4; opacity: 0.85; }
+.key-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 10px;
+}
+.key-cell {
+  border: 1px solid rgba(0, 255, 213, 0.45);
+  border-radius: 6px;
+  padding: 5px 0;
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+.key-cell span { opacity: 0.75; }
+@media (max-width: 420px) {
+  .container { padding: 18px; }
+  h1 { font-size: 22px; }
+  .buttons { gap: 8px; }
+  button { flex: 1; padding: 10px 6px; }
+}
